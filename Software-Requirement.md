@@ -16,6 +16,36 @@
 
 > The main process flow is assumed as follows (Figure-2). User enters the webpage, then login into his account. Then enters the specific topic which is looking for. Then related entity recommendations appear. These entities will make the research more clear and more relevant tweets will appear.  If the user wants, then changes the entities (keywords). After that search will be conducted. Related results will be shown as graphical distribution. These graphs could be changeable with user desires. Then these results will save the search history of the user.
 
+## **Functional Requirements**
+
+* 1.0.0 Web Framework
+* 1.1.0 Login users are able to make their searches, investigate the result of their searches and they should be able to see their previous search results from a web page with different screens.
+*  2.0.0-Authentication 
+*  2.1.0 Users should have registered the webpage with a specific ID and a password.
+* 2.2.0 User authentication should be made with a specific user ID and password.
+*  2.3.0 Login & register screen should be able to appear initially.
+*  3.0.0-Search & Analyse
+*  3.1.0 Search process should be conducted by twitter API’s.
+*  3.2.0 Search process should be conducted with enough number of tweets to show reliable data.
+* 3.3.0 In order to achieve a certain amount of tweets in the local tweet database, tweets should be fetched regularly.
+*  3.4.0 Search process could be done through the local tweet database or it could use twitter stream for instant condition.
+*  3.5.0 The topic which is going to be searched should be entered by the user to the specified section.
+* 3.6.0 Users should be able to add additional keywords to the specified area where located below the topic search screen. 
+* 3.7.0 Search results should be analysed in terms of entity point of view to filter undesirable words such as “the”, “mr.”
+* 4.0.0-Search History
+*  4.1.0 Every search should be recorded to the history section of the user screen where the user could be able to investigate their previous searches in terms of search time topic and search results.
+* 4.2.0 Search results could be downloadable to the computer of the user after the search task was completed and graphs represented at the screen.
+* 5.0.0-Result Representation
+* 5.1.0 Search results should be represented as a chart graph where the X axis time and Y axis are the most frequent and meaningful words through the tweets at the search result screen of the web framework. 
+* 5.2.0Search results graphic types should be optional, users could change the chart graph to bar(histogram) representation where X axis the word(among the most frequent words) and Y axis the number of use at the specified time. 
+
+ ## **Non Functional Requirements**
+* 1.1.1 Search should be conducted in at least 1000 tweets from local or instant sources.
+* 1.1.2 Users can wait up to five minutes to see the results, process time shouldn’t exceed five minutes.
+* 1.1.3 Downloaded previous results should be stored in csv format.
+* 1.1.4 At least one topic should be entered from the user side to start the search process. 
+* 1.1.5 Users could be able to enter up to three keywords at the search screen. 
+* 1.1.6 Search history should be keeped in terms of time, topic and keywords.
 ## Requirement Goal Model
 
 ![Figure-3 Goal Model](https://github.com/seckum/SWE573_skum/blob/master/images/image6.png)
